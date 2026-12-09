@@ -35,7 +35,7 @@ def es_partido(row):
     return bool(
         re.search(r"\b(j\s*\d+|jornada\s*\d+)\b", combinado)
         or re.search(
-            r"\b(amistoso|amistosos|pretemporada|preseason|pre\s+season|"
+            r"\b(amistoso|amistosos|pretemporada|pre\s+temporada|preseason|pre\s+season|"
             r"friendly|friendlies|test|trofeo|trofeos|torneo|torneos|"
             r"copa|copas|liga|league)\b",
             combinado,

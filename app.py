@@ -351,6 +351,10 @@ def main():
         - Análisis panorámico del rendimiento del equipo en partidos.
         - Filtros simplificados por estadístico (Media, Máxima, Sumatorio) y tramos de partido.
 
+        **C. 📈 Análisis de la Carga (Nuevo)**
+        - Microciclo: carga semanal por jugador (entrenos + partido) con semáforo frente a la media de las últimas semanas.
+        - Evolución, picos diarios, exposición a velocidad máxima e histórico del equipo.
+
         #### 💡 Características principales:
         - Mapeo de métricas clave: HSR, Sprint, HMLD y Max Speed.
         - Normalización automática de métricas a 75 minutos para jugadores con menor rodaje o suplentes.
